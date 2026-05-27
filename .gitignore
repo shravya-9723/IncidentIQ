@@ -1,0 +1,7 @@
+.env
+node_modules/
+server/incidentiq.db
+client/dist/
+*.log
+*.err
+incidentiq-smoke.png
